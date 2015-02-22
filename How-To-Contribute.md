@@ -1,5 +1,3 @@
-# How To Contribute
-
 #### A step-by-step guide to contributing to the Atlastory dataset
 
 ***Last updated February, 2015***
