@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+* [How to Contribute](How-To-Contribute)
